@@ -6,7 +6,7 @@ import Providers from "@/components/Providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Statify - Your Spotify Analytics",
+  title: "Spolitics - Your Spotify Analytics",
   description: "Discover your music DNA with beautiful Spotify analytics",
 };
 

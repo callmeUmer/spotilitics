@@ -39,7 +39,7 @@ export default function LoginPage() {
 
           {/* Title */}
           <h1 className="text-4xl font-bold text-center mb-2 bg-gradient-to-r from-spotify-green to-green-400 bg-clip-text text-transparent">
-            Statify
+            Spolitics
           </h1>
 
           {/* Tagline */}

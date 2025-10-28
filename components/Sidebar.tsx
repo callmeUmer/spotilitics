@@ -109,7 +109,7 @@ export default function Sidebar() {
         {/* Logo */}
         <div className="p-6 border-b border-spotify-lightgray/20">
           <h1 className="text-2xl font-bold bg-gradient-to-r from-spotify-green to-green-400 bg-clip-text text-transparent">
-            Statify
+            Spolitics
           </h1>
         </div>
         {sidebarContent}
@@ -119,7 +119,7 @@ export default function Sidebar() {
       <div className="lg:hidden fixed top-0 left-0 right-0 z-50 bg-spotify-darkgray border-b border-spotify-lightgray/20">
         <div className="flex items-center justify-between p-4">
           <h1 className="text-xl font-bold bg-gradient-to-r from-spotify-green to-green-400 bg-clip-text text-transparent">
-            Statify
+            Spolitics
           </h1>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -147,7 +147,7 @@ export default function Sidebar() {
           <aside className="lg:hidden fixed top-0 left-0 bottom-0 w-64 bg-spotify-darkgray z-50 flex flex-col animate-slide-in">
             <div className="p-6 border-b border-spotify-lightgray/20">
               <h1 className="text-2xl font-bold bg-gradient-to-r from-spotify-green to-green-400 bg-clip-text text-transparent">
-                Statify
+                Spolitics
               </h1>
             </div>
             {sidebarContent}

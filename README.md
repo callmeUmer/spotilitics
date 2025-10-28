@@ -1,8 +1,8 @@
-# Statify - Personal Spotify Analytics Dashboard
+# Spolitics - Personal Spotify Analytics Dashboard
 
 A modern, sleek web application for real-time personal Spotify analytics. Discover your music DNA with beautiful visualizations and insights.
 
-![Statify](https://img.shields.io/badge/Spotify-Analytics-1DB954?style=for-the-badge&logo=spotify)
+![Spolitics](https://img.shields.io/badge/Spotify-Analytics-1DB954?style=for-the-badge&logo=spotify)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
 
@@ -49,8 +49,8 @@ A modern, sleek web application for real-time personal Spotify analytics. Discov
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/statify.git
-cd statify
+git clone https://github.com/yourusername/spolitics.git
+cd spolitics
 ```
 
 ### 2. Install Dependencies
@@ -65,7 +65,7 @@ npm install
 2. Log in with your Spotify account
 3. Click "Create an App"
 4. Fill in the details:
-   - **App Name**: Statify (or your preferred name)
+   - **App Name**: Spolitics (or your preferred name)
    - **App Description**: Personal Spotify Analytics Dashboard
 5. After creating, you'll see your **Client ID** and **Client Secret**
 6. Click "Edit Settings"
@@ -123,7 +123,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ## Project Structure
 
 ```
-statify/
+spolitics/
 ├── app/
 │   ├── api/
 │   │   └── auth/
